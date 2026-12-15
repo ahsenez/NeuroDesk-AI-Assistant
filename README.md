@@ -110,5 +110,3 @@ Management Information Systems
 
 
 AI • Python • Flask • Web Development
-
-ahsen ezgğn
