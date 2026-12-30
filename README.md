@@ -108,3 +108,5 @@ Management Information Systems
 
 
 AI • Python • Flask • Web Developmen
+
+Ahsen Ezgün
